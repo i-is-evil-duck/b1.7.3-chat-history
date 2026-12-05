@@ -1,4 +1,4 @@
-# Chat History (Babric / Minecraft b1.7.3)
+﻿# Chat History (Babric / Minecraft b1.7.3)
 
 A small client-side Babric mod for Minecraft beta 1.7.3 that adds chat/command history:
 
@@ -22,5 +22,6 @@ Drop the built jar into your Prism/Babric instance `mods` folder (the same insta
 ## Notes
 
 - Client-side only.
-- History is stored in memory for the current game session (up to 200 entries).
+- History is stored in memory for the current game session.
+- Max history size is configurable via `config/chathistory.properties` (`maxHistory=200` by default, range 10-5000).
 - Works for both chat messages and `/` commands (same chat screen in b1.7.3).

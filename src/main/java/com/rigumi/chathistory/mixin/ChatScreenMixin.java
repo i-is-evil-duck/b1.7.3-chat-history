@@ -1,5 +1,6 @@
-package com.rigumi.chathistory.mixin;
+﻿package com.rigumi.chathistory.mixin;
 
+import com.rigumi.chathistory.ChatHistoryConfig;
 import net.minecraft.client.gui.screen.ChatScreen;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -16,7 +17,6 @@ public abstract class ChatScreenMixin {
     private static final int KEY_UP = 200;
     private static final int KEY_DOWN = 208;
     private static final int KEY_ENTER = 28;
-    private static final int MAX_HISTORY = 200;
 
     @Shadow
     protected String text;
@@ -66,7 +66,8 @@ public abstract class ChatScreenMixin {
                 int last = rigumi$history.size() - 1;
                 if (last < 0 || !current.equals(rigumi$history.get(last))) {
                     rigumi$history.add(current);
-                    if (rigumi$history.size() > MAX_HISTORY) {
+                    int max = ChatHistoryConfig.getMaxHistory();
+                    while (rigumi$history.size() > max) {
                         rigumi$history.remove(0);
                     }
                 }
