@@ -1,4 +1,4 @@
-﻿package com.rigumi.chathistory.mixin;
+package com.rigumi.chathistory.mixin;
 
 import com.rigumi.chathistory.ChatHistoryConfig;
 import net.minecraft.client.gui.screen.ChatScreen;

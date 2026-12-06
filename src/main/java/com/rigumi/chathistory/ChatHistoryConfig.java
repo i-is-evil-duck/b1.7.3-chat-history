@@ -1,4 +1,4 @@
-﻿package com.rigumi.chathistory;
+package com.rigumi.chathistory;
 
 import net.fabricmc.loader.api.FabricLoader;
 
